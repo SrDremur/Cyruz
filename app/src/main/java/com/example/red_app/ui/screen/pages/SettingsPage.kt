@@ -49,7 +49,6 @@ import com.example.red_app.ui.components.PrimaryButton
 
 fun SettingsPage(
     modifier: Modifier = Modifier,
-    onOpenEditarClicked: () -> Unit
 ) {
     var estaEditando by remember { mutableStateOf(false) }
     LazyColumn (
